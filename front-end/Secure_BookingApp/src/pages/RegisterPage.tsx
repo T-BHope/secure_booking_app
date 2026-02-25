@@ -117,7 +117,7 @@ function RegisterPage() {
                 name="phone"
                 value={formData.phone}
                 onChange={handleChange}
-                placeholder="+1 (555) 000-0000"
+                placeholder="0700 000 000"
                 disabled={loading}
               />
             </div>

@@ -8,7 +8,7 @@ function AboutPage() {
         <section className="about-hero">
           <h1>About Secure Booking System</h1>
           <p>Professional, secure, and scalable booking management for service-based businesses</p>
-        </section>
+        </ section>
 
         {/* Mission Section */}
         <section className="mission-section">
